@@ -1,0 +1,28 @@
+# Environment variables (contains secrets - NEVER commit)
+.env
+.env.backup
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+myenv/
+venv/
+*.egg-info/
+
+# Database
+*.db
+*.sqlite3
+
+# Logs
+logs/
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc junk files
+}
+}]
+curl
