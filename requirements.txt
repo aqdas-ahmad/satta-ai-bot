@@ -6,7 +6,6 @@ alembic==1.13.0
 paypalrestsdk==1.13.1
 python-dotenv==1.0.0
 psycopg2-binary==2.9.10
-pymongo==4.6.1
 colorlog==6.8.0
 gunicorn==22.0.0
 greenlet==3.0.0
